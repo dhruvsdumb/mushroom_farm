@@ -17,8 +17,6 @@ def wait_for_start():
         time.sleep(0.1)
 
 def hold_until_z(key, target_z, direction):
-    """Hold key until z reaches target. direction: 'neg' for decreasing, 'pos' for increasing"""
-    print(f"Holding {key} until z {direction} {target_z}")
     hold_key(key)
     time.sleep(0.2)  # small delay to let movement start
     while True:
